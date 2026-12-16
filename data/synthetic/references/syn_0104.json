@@ -1,0 +1,62 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_spiral": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP"
+      ],
+      "lengths": [
+        0.1466871453131864,
+        0.1466871453131864,
+        0.11734971625054914,
+        0.11734971625054914,
+        0.08801228718791185,
+        0.08801228718791185,
+        0.05867485812527455,
+        0.05867485812527455
+      ],
+      "stroke_width": 0.01913310591041562,
+      "attachment_indices": [
+        0,
+        8
+      ]
+    }
+  },
+  "instances": {
+    "inst_spiral": {
+      "prototype_id": "proto_spiral",
+      "transform": {
+        "tx": 0.07500000000000001,
+        "ty": 0.4266564273434068,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "unit": {
+      "type": "instance",
+      "instance_id": "inst_spiral"
+    },
+    "root": {
+      "type": "repeat",
+      "count": 5,
+      "displacement": [
+        0.1758282136717034,
+        0.0
+      ],
+      "child": "unit"
+    }
+  },
+  "root_id": "root",
+  "active_cover_ids": [
+    "inst_spiral"
+  ]
+}

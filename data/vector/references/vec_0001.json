@@ -1,0 +1,80 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p3_00": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.008349146110056927,
+        0.004801109674668831,
+        0.17533206831119547,
+        0.1392321805653961,
+        0.0041745730550284636,
+        0.004801109674668831,
+        0.07096774193548389,
+        0.06721553544536364,
+        0.0041745730550284636,
+        0.004801109674668831,
+        0.06679316888045542,
+        0.1392321805653961,
+        0.0041745730550284636,
+        0.004801109674668831,
+        0.21290322580645166,
+        0.21124882568542858,
+        0.0041745730550284636,
+        0.004801109674668831
+      ],
+      "stroke_width": 0.030487661777683386,
+      "attachment_indices": [
+        0,
+        18
+      ]
+    }
+  },
+  "instances": {
+    "inst_main_00": {
+      "prototype_id": "proto_p3_00",
+      "transform": {
+        "tx": 0.94,
+        "ty": 0.6032238580053799,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "node_main_00": {
+      "type": "instance",
+      "instance_id": "inst_main_00"
+    },
+    "root": {
+      "type": "rotate_repeat",
+      "count": 4,
+      "center": [
+        0.5,
+        0.5
+      ],
+      "step_quarter_turns": 1,
+      "child": "node_main_00"
+    }
+  },
+  "root_id": "root"
+}

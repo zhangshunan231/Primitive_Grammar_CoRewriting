@@ -1,0 +1,304 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p4_00": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT"
+      ],
+      "lengths": [
+        0.08917487748883694,
+        0.057795384472859056,
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.05944991832589129,
+        0.028897692236429528,
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.029724959162945645,
+        0.0018061057647768455,
+        0.001651386620163647
+      ],
+      "stroke_width": 0.015837914369692126,
+      "attachment_indices": [
+        0,
+        11
+      ]
+    },
+    "proto_p4_01": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "lengths": [
+        0.08917487748883694,
+        0.057795384472859056,
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.05944991832589129,
+        0.028897692236429528,
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.03137634578310929
+      ],
+      "stroke_width": 0.015837914369692126,
+      "attachment_indices": [
+        0,
+        9
+      ]
+    },
+    "proto_p4_02": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "lengths": [
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.09412903734932788,
+        0.0018061057647768455,
+        0.001651386620163647
+      ],
+      "stroke_width": 0.015837914369692126,
+      "attachment_indices": [
+        0,
+        5
+      ]
+    },
+    "proto_p4_03": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "LEFT"
+      ],
+      "lengths": [
+        0.001651386620163647,
+        0.0018061057647768455,
+        0.09578042396949153
+      ],
+      "stroke_width": 0.016878234505374994,
+      "attachment_indices": [
+        0,
+        3
+      ]
+    },
+    "proto_p4_04": {
+      "directions": [
+        "DOWN"
+      ],
+      "lengths": [
+        0.08849918247406544
+      ],
+      "stroke_width": 0.017421705806661338,
+      "attachment_indices": [
+        0,
+        1
+      ]
+    }
+  },
+  "instances": {
+    "inst_original_00": {
+      "prototype_id": "proto_p4_00",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_original_01": {
+      "prototype_id": "proto_p4_01",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_original_02": {
+      "prototype_id": "proto_p4_02",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.48353100658982084,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_original_03": {
+      "prototype_id": "proto_p4_03",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.48353100658982084,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_original_04": {
+      "prototype_id": "proto_p4_04",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_mirror_00": {
+      "prototype_id": "proto_p4_00",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_mirror_01": {
+      "prototype_id": "proto_p4_01",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_mirror_02": {
+      "prototype_id": "proto_p4_02",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.48353100658982084,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_mirror_03": {
+      "prototype_id": "proto_p4_03",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.48353100658982084,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_mirror_04": {
+      "prototype_id": "proto_p4_04",
+      "transform": {
+        "tx": 0.15743181058965516,
+        "ty": 0.39503182411575544,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "node_original_00": {
+      "type": "instance",
+      "instance_id": "inst_original_00"
+    },
+    "node_original_01": {
+      "type": "instance",
+      "instance_id": "inst_original_01"
+    },
+    "node_original_02": {
+      "type": "instance",
+      "instance_id": "inst_original_02"
+    },
+    "node_original_03": {
+      "type": "instance",
+      "instance_id": "inst_original_03"
+    },
+    "node_original_04": {
+      "type": "instance",
+      "instance_id": "inst_original_04"
+    },
+    "unit_original": {
+      "type": "compose",
+      "children": [
+        "node_original_00",
+        "node_original_01",
+        "node_original_02",
+        "node_original_03",
+        "node_original_04"
+      ]
+    },
+    "node_mirror_00": {
+      "type": "instance",
+      "instance_id": "inst_mirror_00"
+    },
+    "node_mirror_01": {
+      "type": "instance",
+      "instance_id": "inst_mirror_01"
+    },
+    "node_mirror_02": {
+      "type": "instance",
+      "instance_id": "inst_mirror_02"
+    },
+    "node_mirror_03": {
+      "type": "instance",
+      "instance_id": "inst_mirror_03"
+    },
+    "node_mirror_04": {
+      "type": "instance",
+      "instance_id": "inst_mirror_04"
+    },
+    "unit_mirror": {
+      "type": "compose",
+      "children": [
+        "node_mirror_00",
+        "node_mirror_01",
+        "node_mirror_02",
+        "node_mirror_03",
+        "node_mirror_04"
+      ]
+    },
+    "original_repeat": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.22837879294022986,
+        0.0
+      ],
+      "child": "unit_original"
+    },
+    "mirror_repeat": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.22837879294022986,
+        0.0
+      ],
+      "child": "unit_mirror"
+    },
+    "mirrored": {
+      "type": "reflect",
+      "axis": "horizontal",
+      "value": 0.5,
+      "child": "mirror_repeat"
+    },
+    "root": {
+      "type": "compose",
+      "children": [
+        "original_repeat",
+        "mirrored"
+      ]
+    }
+  },
+  "root_id": "root"
+}

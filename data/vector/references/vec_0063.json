@@ -1,0 +1,101 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p6_00": {
+      "directions": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.15499072275165582,
+        0.07294330133975054,
+        0.0027191354868711546,
+        0.002605117904991091,
+        0.07613579363239233,
+        0.03647165066987527,
+        0.0027191354868711546,
+        0.002605117904991091,
+        0.03806789681619616,
+        0.07554841924474164,
+        0.0027191354868711546,
+        0.002605117904991091,
+        0.15770985823852696,
+        0.11462518781960798,
+        0.0027191354868711546,
+        0.002605117904991091
+      ],
+      "stroke_width": 0.014425459787206992,
+      "attachment_indices": [
+        0,
+        16
+      ]
+    }
+  },
+  "instances": {
+    "inst_a_00": {
+      "prototype_id": "proto_p6_00",
+      "transform": {
+        "tx": 0.06,
+        "ty": 0.5560100349573085,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_b_00": {
+      "prototype_id": "proto_p6_00",
+      "transform": {
+        "tx": 0.06,
+        "ty": 0.5560100349573085,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "node_a_00": {
+      "type": "instance",
+      "instance_id": "inst_a_00"
+    },
+    "node_b_00": {
+      "type": "instance",
+      "instance_id": "inst_b_00"
+    },
+    "b_reflected": {
+      "type": "reflect",
+      "axis": "vertical",
+      "value": 0.2728322968471981,
+      "child": "node_b_00"
+    },
+    "pair": {
+      "type": "compose",
+      "children": [
+        "node_a_00",
+        "b_reflected"
+      ]
+    },
+    "root": {
+      "type": "repeat",
+      "count": 2,
+      "displacement": [
+        0.45433540630560376,
+        0.0
+      ],
+      "child": "pair"
+    }
+  },
+  "root_id": "root"
+}

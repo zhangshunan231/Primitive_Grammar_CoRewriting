@@ -1,0 +1,89 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_spiral": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP"
+      ],
+      "lengths": [
+        0.13342597785707727,
+        0.13342597785707727,
+        0.10674078228566183,
+        0.10674078228566183,
+        0.08005558671424637,
+        0.08005558671424637,
+        0.0533703911428309,
+        0.0533703911428309
+      ],
+      "stroke_width": 0.012971970069438067,
+      "attachment_indices": [
+        0,
+        8
+      ]
+    }
+  },
+  "instances": {
+    "inst_left": {
+      "prototype_id": "proto_spiral",
+      "transform": {
+        "tx": 0.07500000000000001,
+        "ty": 0.4332870110714614,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_right_source": {
+      "prototype_id": "proto_spiral",
+      "transform": {
+        "tx": 0.22325108650786366,
+        "ty": 0.4332870110714614,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "left": {
+      "type": "instance",
+      "instance_id": "inst_left"
+    },
+    "right_source": {
+      "type": "instance",
+      "instance_id": "inst_right_source"
+    },
+    "right": {
+      "type": "reflect",
+      "axis": "vertical",
+      "value": 0.2850223725528068,
+      "child": "right_source"
+    },
+    "pair": {
+      "type": "compose",
+      "children": [
+        "left",
+        "right"
+      ]
+    },
+    "root": {
+      "type": "repeat",
+      "count": 3,
+      "displacement": [
+        0.28910317070112496,
+        0.0
+      ],
+      "child": "pair"
+    }
+  },
+  "root_id": "root",
+  "active_cover_ids": [
+    "inst_left",
+    "inst_right_source"
+  ]
+}

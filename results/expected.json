@@ -1,0 +1,974 @@
+{
+  "table3": [
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "operator_f1",
+      "mean": 0.7783954451345756,
+      "sd": 0.39294178384217376,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "prototype_f1",
+      "mean": 0.8388919616409548,
+      "sd": 0.3057969699078536,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "free_parameter_count",
+      "mean": 26.395652173913042,
+      "sd": 21.846726459504012,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "boundary_f1",
+      "mean": 0.7601695136622764,
+      "sd": 0.31530282705643475,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "center_path_distance",
+      "mean": 0.0036604537815125666,
+      "sd": 0.001793216398517438,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "v10_common",
+      "metric": "runtime_seconds",
+      "mean": 15.665967543913132,
+      "sd": 12.134580850062845,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "operator_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "prototype_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "mean": 87.63913043478261,
+      "sd": 50.30826578433661,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "boundary_f1",
+      "mean": 0.7168812646439452,
+      "sd": 0.32380241262547427,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "center_path_distance",
+      "mean": 0.0038421320531800513,
+      "sd": 0.0018465131399091732,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "flat_vectorization",
+      "metric": "runtime_seconds",
+      "mean": 5.459331223064953,
+      "sd": 5.919937050116328,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "mean": 0.4600414078674948,
+      "sd": 0.4926712176653611,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "mean": 0.5869461283120251,
+      "sd": 0.4208702835477329,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "mean": 53.91228070175438,
+      "sd": 54.11507747970538,
+      "n_total": 230,
+      "n_defined": 228
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "mean": 0.6684246503679354,
+      "sd": 0.3436431801514767,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "mean": 0.002869592262807628,
+      "sd": 0.002369362131876545,
+      "n_total": 230,
+      "n_defined": 228
+    },
+    {
+      "subset": "all",
+      "method": "polyvector_fixed_grammar",
+      "metric": "runtime_seconds",
+      "mean": 8.672942895211442,
+      "sd": 6.839071678598546,
+      "n_total": 230,
+      "n_defined": 230
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "operator_f1",
+      "mean": 0.8625,
+      "sd": 0.3174620084731297,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "prototype_f1",
+      "mean": 0.9175947423376942,
+      "sd": 0.23837466209756983,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "free_parameter_count",
+      "mean": 20.96,
+      "sd": 16.29024619863436,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "boundary_f1",
+      "mean": 0.8041070407838783,
+      "sd": 0.2773406536945302,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "center_path_distance",
+      "mean": 0.003208760776408042,
+      "sd": 0.0009533535647599471,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "v10_common",
+      "metric": "runtime_seconds",
+      "mean": 16.58015996798873,
+      "sd": 14.014194861435076,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "operator_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "prototype_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "mean": 79.15,
+      "sd": 39.73405912495544,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "boundary_f1",
+      "mean": 0.7444580566439675,
+      "sd": 0.3011971796876133,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "center_path_distance",
+      "mean": 0.0034743315416729532,
+      "sd": 0.0010049135783600498,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "flat_vectorization",
+      "metric": "runtime_seconds",
+      "mean": 6.421288173007778,
+      "sd": 7.260380164604235,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "mean": 0.46285714285714286,
+      "sd": 0.4939835925757812,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "mean": 0.6001833700736418,
+      "sd": 0.4472135883117996,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "mean": 53.32,
+      "sd": 58.035844026939,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "mean": 0.6689373061989506,
+      "sd": 0.3463461328804771,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "mean": 0.0021338772489515375,
+      "sd": 0.001444311488597481,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "synthetic",
+      "method": "polyvector_fixed_grammar",
+      "metric": "runtime_seconds",
+      "mean": 8.235492426995188,
+      "sd": 6.650297010297523,
+      "n_total": 100,
+      "n_defined": 100
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "operator_f1",
+      "mean": 0.7672619047619048,
+      "sd": 0.4018716616041379,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "prototype_f1",
+      "mean": 0.8767417385763179,
+      "sd": 0.2593136491439736,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "free_parameter_count",
+      "mean": 26.875,
+      "sd": 24.43766288106552,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "boundary_f1",
+      "mean": 0.8861991730297685,
+      "sd": 0.21845911287804293,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "center_path_distance",
+      "mean": 0.0030187712331531517,
+      "sd": 0.0008953146033087609,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "v10_common",
+      "metric": "runtime_seconds",
+      "mean": 14.746650353784208,
+      "sd": 11.390006942116827,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "operator_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "prototype_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "mean": 98.3875,
+      "sd": 54.508968893874865,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "boundary_f1",
+      "mean": 0.8629735498742865,
+      "sd": 0.2350569363125477,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "center_path_distance",
+      "mean": 0.0032010092103201904,
+      "sd": 0.0009049373796419374,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "flat_vectorization",
+      "metric": "runtime_seconds",
+      "mean": 3.489089510036865,
+      "sd": 2.9943701589570617,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "mean": 0.4982142857142857,
+      "sd": 0.4952597569102264,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "mean": 0.6492402881018186,
+      "sd": 0.4027432025556291,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "mean": 57.43589743589744,
+      "sd": 58.18054964484572,
+      "n_total": 80,
+      "n_defined": 78
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "mean": 0.7999026623050058,
+      "sd": 0.2730898622316645,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "mean": 0.0021597672309429865,
+      "sd": 0.0017311084206289543,
+      "n_total": 80,
+      "n_defined": 78
+    },
+    {
+      "subset": "vector",
+      "method": "polyvector_fixed_grammar",
+      "metric": "runtime_seconds",
+      "mean": 10.126517122489167,
+      "sd": 8.02925938704147,
+      "n_total": 80,
+      "n_defined": 80
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "operator_f1",
+      "mean": 0.628,
+      "sd": 0.4689139282521298,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "prototype_f1",
+      "mean": 0.6209267571508951,
+      "sd": 0.3877477890141063,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "free_parameter_count",
+      "mean": 36.5,
+      "sd": 23.805547286980257,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "boundary_f1",
+      "mean": 0.47064700443108515,
+      "sd": 0.34185119519056395,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "center_path_distance",
+      "mean": 0.005590531869096681,
+      "sd": 0.0026475633748406875,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "v10_common",
+      "metric": "runtime_seconds",
+      "mean": 15.308490199968219,
+      "sd": 8.887059722516463,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "operator_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "prototype_f1",
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "mean": 87.42,
+      "sd": 59.26457110074367,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "boundary_f1",
+      "mean": 0.4279800242753547,
+      "sd": 0.30994957275222645,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "center_path_distance",
+      "mean": 0.005603529624770027,
+      "sd": 0.002908799794191288,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "flat_vectorization",
+      "metric": "runtime_seconds",
+      "mean": 6.68780406402424,
+      "sd": 5.74985444803304,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "mean": 0.3933333333333333,
+      "sd": 0.48883219625938434,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "mean": 0.46080098912512235,
+      "sd": 0.3732269562355685,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "mean": 49.6,
+      "sd": 37.45255502033233,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "mean": 0.45703451960659214,
+      "sd": 0.3398152537444005,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "mean": 0.005448349340228651,
+      "sd": 0.0028967129251368192,
+      "n_total": 50,
+      "n_defined": 50
+    },
+    {
+      "subset": "real",
+      "method": "polyvector_fixed_grammar",
+      "metric": "runtime_seconds",
+      "mean": 7.2221250679995865,
+      "sd": 4.394138474565842,
+      "n_total": 50,
+      "n_defined": 50
+    }
+  ],
+  "paired_tests": [
+    {
+      "subset": "all",
+      "baseline": "flat_vectorization",
+      "metric": "operator_f1",
+      "n_source_motifs": 218,
+      "p_raw": 1.1349667560802263e-36,
+      "p_holm": 9.07973404864181e-36
+    },
+    {
+      "subset": "all",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "n_source_motifs": 218,
+      "p_raw": 1.4091469855599324e-16,
+      "p_holm": 8.454881913359594e-16
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "flat_vectorization",
+      "metric": "operator_f1",
+      "n_source_motifs": 100,
+      "p_raw": 6.768682654055182e-20,
+      "p_holm": 4.738077857838627e-19
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "n_source_motifs": 100,
+      "p_raw": 7.054472959212745e-10,
+      "p_holm": 2.821789183685098e-09
+    },
+    {
+      "subset": "vector",
+      "baseline": "flat_vectorization",
+      "metric": "operator_f1",
+      "n_source_motifs": 80,
+      "p_raw": 2.8534232272948266e-14,
+      "p_holm": 1.4267116136474134e-13
+    },
+    {
+      "subset": "vector",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "n_source_motifs": 80,
+      "p_raw": 4.9847194911669675e-06,
+      "p_holm": 1.4954158473500903e-05
+    },
+    {
+      "subset": "real",
+      "baseline": "flat_vectorization",
+      "metric": "operator_f1",
+      "n_source_motifs": 38,
+      "p_raw": 1.089998193981032e-05,
+      "p_holm": 2.179996387962064e-05
+    },
+    {
+      "subset": "real",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "operator_f1",
+      "n_source_motifs": 38,
+      "p_raw": 0.002589269573052583,
+      "p_holm": 0.002589269573052583
+    },
+    {
+      "subset": "all",
+      "baseline": "flat_vectorization",
+      "metric": "prototype_f1",
+      "n_source_motifs": 218,
+      "p_raw": 1.690178824536871e-40,
+      "p_holm": 1.3521430596294968e-39
+    },
+    {
+      "subset": "all",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "n_source_motifs": 218,
+      "p_raw": 3.2207238432581343e-16,
+      "p_holm": 1.6103619216290672e-15
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "flat_vectorization",
+      "metric": "prototype_f1",
+      "n_source_motifs": 100,
+      "p_raw": 6.76982263054893e-21,
+      "p_holm": 4.738875841384251e-20
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "n_source_motifs": 100,
+      "p_raw": 3.441861751514679e-09,
+      "p_holm": 1.3767447006058716e-08
+    },
+    {
+      "subset": "vector",
+      "baseline": "flat_vectorization",
+      "metric": "prototype_f1",
+      "n_source_motifs": 80,
+      "p_raw": 1.559817837464063e-16,
+      "p_holm": 9.358907024784378e-16
+    },
+    {
+      "subset": "vector",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "n_source_motifs": 80,
+      "p_raw": 1.4067216654620035e-06,
+      "p_holm": 2.813443330924007e-06
+    },
+    {
+      "subset": "real",
+      "baseline": "flat_vectorization",
+      "metric": "prototype_f1",
+      "n_source_motifs": 38,
+      "p_raw": 7.737606239628432e-07,
+      "p_holm": 2.3212818718885296e-06
+    },
+    {
+      "subset": "real",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "prototype_f1",
+      "n_source_motifs": 38,
+      "p_raw": 0.017872105939537194,
+      "p_holm": 0.017872105939537194
+    },
+    {
+      "subset": "all",
+      "baseline": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 218,
+      "p_raw": 2.1455690789969134e-37,
+      "p_holm": 1.7164552631975307e-36
+    },
+    {
+      "subset": "all",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 216,
+      "p_raw": 2.3172812997935618e-17,
+      "p_holm": 1.3903687798761372e-16
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 100,
+      "p_raw": 4.691566182425965e-18,
+      "p_holm": 3.284096327698176e-17
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 100,
+      "p_raw": 6.788954168859199e-11,
+      "p_holm": 2.7155816675436797e-10
+    },
+    {
+      "subset": "vector",
+      "baseline": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 80,
+      "p_raw": 7.524388698360991e-15,
+      "p_holm": 3.7621943491804955e-14
+    },
+    {
+      "subset": "vector",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 78,
+      "p_raw": 8.810713884599832e-07,
+      "p_holm": 1.7621427769199665e-06
+    },
+    {
+      "subset": "real",
+      "baseline": "flat_vectorization",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 38,
+      "p_raw": 7.703412704477024e-08,
+      "p_holm": 2.3110238113431074e-07
+    },
+    {
+      "subset": "real",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "free_parameter_count",
+      "n_source_motifs": 38,
+      "p_raw": 0.029887748777810086,
+      "p_holm": 0.029887748777810086
+    },
+    {
+      "subset": "all",
+      "baseline": "flat_vectorization",
+      "metric": "boundary_f1",
+      "n_source_motifs": 218,
+      "p_raw": 0.00035197598437208843,
+      "p_holm": 0.0021118559062325306
+    },
+    {
+      "subset": "all",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "n_source_motifs": 218,
+      "p_raw": 5.89461270406393e-06,
+      "p_holm": 4.1262288928447505e-05
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "flat_vectorization",
+      "metric": "boundary_f1",
+      "n_source_motifs": 100,
+      "p_raw": 0.0006476852777277318,
+      "p_holm": 0.003238426388638659
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "n_source_motifs": 100,
+      "p_raw": 2.0900750893643604e-06,
+      "p_holm": 1.6720600714914883e-05
+    },
+    {
+      "subset": "vector",
+      "baseline": "flat_vectorization",
+      "metric": "boundary_f1",
+      "n_source_motifs": 80,
+      "p_raw": 0.06499060357579697,
+      "p_holm": 0.23279951050551145
+    },
+    {
+      "subset": "vector",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "n_source_motifs": 80,
+      "p_raw": 0.05819987762637786,
+      "p_holm": 0.23279951050551145
+    },
+    {
+      "subset": "real",
+      "baseline": "flat_vectorization",
+      "metric": "boundary_f1",
+      "n_source_motifs": 38,
+      "p_raw": 0.6876647770351805,
+      "p_holm": 0.9167625901556644
+    },
+    {
+      "subset": "real",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "boundary_f1",
+      "n_source_motifs": 38,
+      "p_raw": 0.4583812950778322,
+      "p_holm": 0.9167625901556644
+    },
+    {
+      "subset": "all",
+      "baseline": "flat_vectorization",
+      "metric": "center_path_distance",
+      "n_source_motifs": 218,
+      "p_raw": 3.297833974810495e-05,
+      "p_holm": 0.00016489169874052474
+    },
+    {
+      "subset": "all",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "n_source_motifs": 216,
+      "p_raw": 5.854565225233825e-18,
+      "p_holm": 4.68365218018706e-17
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "flat_vectorization",
+      "metric": "center_path_distance",
+      "n_source_motifs": 100,
+      "p_raw": 0.00013433252282685963,
+      "p_holm": 0.0005373300913074385
+    },
+    {
+      "subset": "synthetic",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "n_source_motifs": 100,
+      "p_raw": 6.91440354759327e-11,
+      "p_holm": 4.840082483315289e-10
+    },
+    {
+      "subset": "vector",
+      "baseline": "flat_vectorization",
+      "metric": "center_path_distance",
+      "n_source_motifs": 80,
+      "p_raw": 0.013327938554541759,
+      "p_holm": 0.03998381566362528
+    },
+    {
+      "subset": "vector",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "n_source_motifs": 78,
+      "p_raw": 7.033423051206528e-09,
+      "p_holm": 4.2200538307239166e-08
+    },
+    {
+      "subset": "real",
+      "baseline": "flat_vectorization",
+      "metric": "center_path_distance",
+      "n_source_motifs": 38,
+      "p_raw": 0.8074645392189268,
+      "p_holm": 1.0
+    },
+    {
+      "subset": "real",
+      "baseline": "polyvector_fixed_grammar",
+      "metric": "center_path_distance",
+      "n_source_motifs": 38,
+      "p_raw": 0.5659611264854902,
+      "p_holm": 1.0
+    }
+  ]
+}

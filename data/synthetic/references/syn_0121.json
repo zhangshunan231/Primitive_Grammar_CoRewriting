@@ -1,0 +1,92 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_upper": {
+      "directions": [
+        "UP",
+        "RIGHT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.0740685096153846,
+        0.10216346153846152,
+        0.0740685096153846
+      ],
+      "stroke_width": 0.013408954326923074,
+      "attachment_indices": [
+        0,
+        3
+      ]
+    },
+    "proto_lower": {
+      "directions": [
+        "DOWN",
+        "RIGHT",
+        "UP"
+      ],
+      "lengths": [
+        0.07999399038461537,
+        0.11033653846153846,
+        0.07999399038461537
+      ],
+      "stroke_width": 0.013408954326923074,
+      "attachment_indices": [
+        0,
+        3
+      ]
+    }
+  },
+  "instances": {
+    "inst_upper": {
+      "prototype_id": "proto_upper",
+      "transform": {
+        "tx": 0.07500000000000007,
+        "ty": 0.49703725961538464,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_lower": {
+      "prototype_id": "proto_lower",
+      "transform": {
+        "tx": 0.17716346153846158,
+        "ty": 0.49703725961538464,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "upper": {
+      "type": "instance",
+      "instance_id": "inst_upper"
+    },
+    "lower": {
+      "type": "instance",
+      "instance_id": "inst_lower"
+    },
+    "connected_unit": {
+      "type": "connect",
+      "endpoint_a": "end",
+      "endpoint_b": "start",
+      "children": [
+        "upper",
+        "lower"
+      ]
+    },
+    "root": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.21249999999999997,
+        0.0
+      ],
+      "child": "connected_unit"
+    }
+  },
+  "root_id": "root",
+  "active_cover_ids": [
+    "inst_lower",
+    "inst_upper"
+  ]
+}

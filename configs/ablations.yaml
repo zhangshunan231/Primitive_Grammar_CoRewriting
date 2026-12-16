@@ -1,0 +1,11 @@
+base: configs/v10.yaml
+protocol: common
+variants:
+  full: Full V10
+  without_global_expansion: Disable additional global structure proposals
+  without_phase_relocation: Disable repeat phase and extent refinement
+  without_both_modules: Disable both late stages
+  no_prototype_assignment_rewrites: Exclude tie, untie and reassignment
+  sequential_recovery: Select a single initial cover, then recover the grammar
+  per_cover_b1_budget_matched: Independent width 1 with Full's image-specific score budgets
+  per_cover_b4_budget_matched: Independent width 4 with Full's image-specific score budgets

@@ -1,0 +1,114 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p3_00": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.008293740645274574,
+        0.004131062627982305,
+        0.17416855355076608,
+        0.11980081621148683,
+        0.004146870322637287,
+        0.004131062627982305,
+        0.07049679548483388,
+        0.05783487679175226,
+        0.004146870322637287,
+        0.004131062627982305,
+        0.0663499251621966,
+        0.11980081621148683,
+        0.004146870322637287,
+        0.004131062627982305,
+        0.21149038645450166,
+        0.1817667556312214,
+        0.004146870322637287,
+        0.004131062627982305
+      ],
+      "stroke_width": 0.02788927632080592,
+      "attachment_indices": [
+        0,
+        18
+      ]
+    }
+  },
+  "instances": {
+    "inst_original_00": {
+      "prototype_id": "proto_p3_00",
+      "transform": {
+        "tx": 0.6828940399964882,
+        "ty": 0.47684956637386144,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    },
+    "inst_mirror_00": {
+      "prototype_id": "proto_p3_00",
+      "transform": {
+        "tx": 0.6828940399964882,
+        "ty": 0.47684956637386144,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    }
+  },
+  "nodes": {
+    "node_original_00": {
+      "type": "instance",
+      "instance_id": "inst_original_00"
+    },
+    "node_mirror_00": {
+      "type": "instance",
+      "instance_id": "inst_mirror_00"
+    },
+    "original_repeat": {
+      "type": "repeat",
+      "count": 3,
+      "displacement": [
+        -0.31144701999824415,
+        0.0
+      ],
+      "child": "node_original_00"
+    },
+    "mirror_repeat": {
+      "type": "repeat",
+      "count": 3,
+      "displacement": [
+        -0.31144701999824415,
+        0.0
+      ],
+      "child": "node_mirror_00"
+    },
+    "mirrored": {
+      "type": "reflect",
+      "axis": "horizontal",
+      "value": 0.5,
+      "child": "mirror_repeat"
+    },
+    "root": {
+      "type": "compose",
+      "children": [
+        "original_repeat",
+        "mirrored"
+      ]
+    }
+  },
+  "root_id": "root"
+}

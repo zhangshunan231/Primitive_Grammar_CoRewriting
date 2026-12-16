@@ -1,0 +1,100 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_hook": {
+      "directions": [
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.2125,
+        0.16575,
+        0.13175,
+        0.068,
+        0.065875,
+        0.057375,
+        0.09987499999999999,
+        0.172125,
+        0.04675
+      ],
+      "stroke_width": 0.030982500000000003,
+      "attachment_indices": [
+        0,
+        9
+      ]
+    }
+  },
+  "instances": {
+    "inst_top": {
+      "prototype_id": "proto_hook",
+      "transform": {
+        "tx": 0.07500000000000001,
+        "ty": 0.46599999999999997,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    },
+    "inst_bottom_source": {
+      "prototype_id": "proto_hook",
+      "transform": {
+        "tx": 0.07500000000000001,
+        "ty": 0.46599999999999997,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "top_source": {
+      "type": "instance",
+      "instance_id": "inst_top"
+    },
+    "top": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.2125,
+        0.0
+      ],
+      "child": "top_source"
+    },
+    "bottom_source": {
+      "type": "instance",
+      "instance_id": "inst_bottom_source"
+    },
+    "bottom_repeat": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.2125,
+        0.0
+      ],
+      "child": "bottom_source"
+    },
+    "bottom": {
+      "type": "reflect",
+      "axis": "horizontal",
+      "value": 0.5,
+      "child": "bottom_repeat"
+    },
+    "root": {
+      "type": "compose",
+      "children": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "root_id": "root",
+  "active_cover_ids": [
+    "inst_bottom_source",
+    "inst_top"
+  ]
+}

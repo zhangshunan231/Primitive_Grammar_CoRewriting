@@ -1,0 +1,207 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p4_00": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT"
+      ],
+      "lengths": [
+        0.08489233854112373,
+        0.056612119896248723,
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.05659489236074914,
+        0.028306059948124362,
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.02829744618037457,
+        0.0017691287467577726,
+        0.0015720803433541429
+      ],
+      "stroke_width": 0.014884256586719088,
+      "attachment_indices": [
+        0,
+        11
+      ]
+    },
+    "proto_p4_01": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "lengths": [
+        0.08489233854112373,
+        0.056612119896248723,
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.05659489236074914,
+        0.028306059948124362,
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.029869526523728717
+      ],
+      "stroke_width": 0.014884256586719088,
+      "attachment_indices": [
+        0,
+        9
+      ]
+    },
+    "proto_p4_02": {
+      "directions": [
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "lengths": [
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.08960857957118616,
+        0.0017691287467577726,
+        0.0015720803433541429
+      ],
+      "stroke_width": 0.014884256586719088,
+      "attachment_indices": [
+        0,
+        5
+      ]
+    },
+    "proto_p4_03": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "LEFT"
+      ],
+      "lengths": [
+        0.0015720803433541429,
+        0.0017691287467577726,
+        0.0911806599145403
+      ],
+      "stroke_width": 0.015861935305671225,
+      "attachment_indices": [
+        0,
+        3
+      ]
+    },
+    "proto_p4_04": {
+      "directions": [
+        "DOWN"
+      ],
+      "lengths": [
+        0.08668730859113087
+      ],
+      "stroke_width": 0.016372682245390995,
+      "attachment_indices": [
+        0,
+        1
+      ]
+    }
+  },
+  "instances": {
+    "inst_main_00": {
+      "prototype_id": "proto_p4_00",
+      "transform": {
+        "tx": 0.8472472597421055,
+        "ty": 0.45577178133105567,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    },
+    "inst_main_01": {
+      "prototype_id": "proto_p4_01",
+      "transform": {
+        "tx": 0.8472472597421055,
+        "ty": 0.45577178133105567,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    },
+    "inst_main_02": {
+      "prototype_id": "proto_p4_02",
+      "transform": {
+        "tx": 0.8472472597421055,
+        "ty": 0.5424590899221866,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    },
+    "inst_main_03": {
+      "prototype_id": "proto_p4_03",
+      "transform": {
+        "tx": 0.8472472597421055,
+        "ty": 0.5424590899221866,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    },
+    "inst_main_04": {
+      "prototype_id": "proto_p4_04",
+      "transform": {
+        "tx": 0.8472472597421055,
+        "ty": 0.45577178133105567,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    }
+  },
+  "nodes": {
+    "node_main_00": {
+      "type": "instance",
+      "instance_id": "inst_main_00"
+    },
+    "node_main_01": {
+      "type": "instance",
+      "instance_id": "inst_main_01"
+    },
+    "node_main_02": {
+      "type": "instance",
+      "instance_id": "inst_main_02"
+    },
+    "node_main_03": {
+      "type": "instance",
+      "instance_id": "inst_main_03"
+    },
+    "node_main_04": {
+      "type": "instance",
+      "instance_id": "inst_main_04"
+    },
+    "unit_main": {
+      "type": "compose",
+      "children": [
+        "node_main_00",
+        "node_main_01",
+        "node_main_02",
+        "node_main_03",
+        "node_main_04"
+      ]
+    },
+    "root": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        -0.2314981731614037,
+        0.0
+      ],
+      "child": "unit_main"
+    }
+  },
+  "root_id": "root"
+}

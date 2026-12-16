@@ -1,0 +1,59 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "unit": {
+      "directions": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.12691482,
+        0.09179688,
+        0.06887638,
+        0.06054688,
+        0.114928,
+        0.10742188,
+        0.17545572,
+        0.16992188,
+        0.2153799,
+        0.19921875
+      ],
+      "stroke_width": 0.0275
+    }
+  },
+  "instances": {
+    "unit": {
+      "prototype_id": "unit",
+      "transform": {
+        "tx": 0.2890625,
+        "ty": 0.60742188,
+        "quarter_turns": 0,
+        "reflected": true
+      }
+    }
+  },
+  "nodes": {
+    "unit": {
+      "type": "instance",
+      "instance_id": "unit"
+    },
+    "repeat": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.21289062,
+        0.0
+      ],
+      "child": "unit"
+    }
+  },
+  "root_id": "repeat"
+}

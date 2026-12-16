@@ -1,0 +1,54 @@
+kind: full
+name: keyfret_v10
+base_config: configs/mvp.yaml
+split: data/synthetic/split.json
+variants:
+- full
+config_overrides:
+  render:
+    width: 192
+    height: 192
+    supersampling: 2
+  primitive_graph:
+    width_relative_tolerance: 0.35
+    max_path_atoms: 14
+    max_periodic_path_atoms: 14
+    max_periodic_path_candidates: 192
+    max_periodic_trails: 10000
+    max_periodic_trails_per_signature: 128
+    max_periodic_family_combinations: 100000
+  complexity:
+    prototypes: 0.5
+    operators: 0.02
+  loss:
+    complexity: 0.1
+  search:
+    rewrite_mode: fixed
+    beam_width: 4
+    max_depth: 4
+    patience: 3
+    geometry_tolerance: 0.02
+    reserve_rewrite_lanes: true
+    initial_optimization_steps: 0
+    proposal_optimization_steps: 0
+    final_optimization_steps: 0
+    gate_coupled_decomposition: true
+    merge_min_cheap_score: 0.35
+    final_rerank_resolution: 192
+    raster_equivalence_absolute: 0.004
+    raster_equivalence_relative: 0.02
+    structural_equivalence_margin: 0.02
+    selection_prototype_cost: 1.0
+    selection_relation_reward: 0.25
+    final_reflect_factoring: true
+    final_rotate_factoring: true
+    proposal_caps:
+      decomposition: 8
+      correspondence: 16
+      hierarchy: 0
+evaluation:
+  boundary_tolerance: 0.015
+  occurrence_tolerance: 0.015
+  operator_parameter_tolerance: 0.015
+  operator_scope_f1_threshold: 0.8
+  operator_count_tolerance: 0

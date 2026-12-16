@@ -1,0 +1,205 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_p2_00": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "DOWN"
+      ],
+      "lengths": [
+        0.001202874000341895,
+        0.1408213823988814,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.13953338403965984,
+        0.12981971189896876,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.10946153403111245,
+        0.10011520154920474,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.07938968402256506,
+        0.06490985594948438,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.048114960013675795,
+        0.024203675099807736,
+        0.001202874000341895,
+        0.002200334099982522
+      ],
+      "stroke_width": 0.005394572529375882,
+      "attachment_indices": [
+        0,
+        20
+      ]
+    },
+    "proto_p2_01": {
+      "directions": [
+        "LEFT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "RIGHT",
+        "UP"
+      ],
+      "lengths": [
+        0.00240574800068379,
+        0.001100167049991261,
+        0.13231614003760844,
+        0.12871954484897752,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.10946153403111245,
+        0.09901503449921346,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.07938968402256506,
+        0.06490985594948438,
+        0.001202874000341895,
+        0.001100167049991261,
+        0.048114960013675795,
+        0.025303842149798996,
+        0.001202874000341895,
+        0.002200334099982522
+      ],
+      "stroke_width": 0.005394572529375882,
+      "attachment_indices": [
+        0,
+        18
+      ]
+    }
+  },
+  "instances": {
+    "inst_original_00": {
+      "prototype_id": "proto_p2_00",
+      "transform": {
+        "tx": 0.6491330103743529,
+        "ty": 0.06120287400034189,
+        "quarter_turns": 1,
+        "reflected": false
+      }
+    },
+    "inst_original_01": {
+      "prototype_id": "proto_p2_01",
+      "transform": {
+        "tx": 0.6513333444743354,
+        "ty": 0.21035925004273687,
+        "quarter_turns": 1,
+        "reflected": false
+      }
+    },
+    "inst_mirror_00": {
+      "prototype_id": "proto_p2_00",
+      "transform": {
+        "tx": 0.6491330103743529,
+        "ty": 0.06120287400034189,
+        "quarter_turns": 1,
+        "reflected": false
+      }
+    },
+    "inst_mirror_01": {
+      "prototype_id": "proto_p2_01",
+      "transform": {
+        "tx": 0.6513333444743354,
+        "ty": 0.21035925004273687,
+        "quarter_turns": 1,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "node_original_00": {
+      "type": "instance",
+      "instance_id": "inst_original_00"
+    },
+    "node_original_01": {
+      "type": "instance",
+      "instance_id": "inst_original_01"
+    },
+    "unit_original": {
+      "type": "compose",
+      "children": [
+        "node_original_00",
+        "node_original_01"
+      ]
+    },
+    "node_mirror_00": {
+      "type": "instance",
+      "instance_id": "inst_mirror_00"
+    },
+    "node_mirror_01": {
+      "type": "instance",
+      "instance_id": "inst_mirror_01"
+    },
+    "unit_mirror": {
+      "type": "compose",
+      "children": [
+        "node_mirror_00",
+        "node_mirror_01"
+      ]
+    },
+    "original_repeat": {
+      "type": "repeat",
+      "count": 5,
+      "displacement": [
+        0.0,
+        0.18241018748931578
+      ],
+      "child": "unit_original"
+    },
+    "mirror_repeat": {
+      "type": "repeat",
+      "count": 5,
+      "displacement": [
+        0.0,
+        0.18241018748931578
+      ],
+      "child": "unit_mirror"
+    },
+    "mirrored": {
+      "type": "reflect",
+      "axis": "vertical",
+      "value": 0.5,
+      "child": "mirror_repeat"
+    },
+    "root": {
+      "type": "compose",
+      "children": [
+        "original_repeat",
+        "mirrored"
+      ]
+    }
+  },
+  "root_id": "root"
+}

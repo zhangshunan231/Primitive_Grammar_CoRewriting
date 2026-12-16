@@ -1,0 +1,66 @@
+{
+  "version": "0.1",
+  "prototypes": {
+    "proto_meander": {
+      "directions": [
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "RIGHT"
+      ],
+      "lengths": [
+        0.2125,
+        0.2125,
+        0.17,
+        0.17,
+        0.11050000000000001,
+        0.11050000000000001,
+        0.057375,
+        0.057375,
+        0.09562499999999999,
+        0.116875
+      ],
+      "stroke_width": 0.0265625,
+      "attachment_indices": [
+        0,
+        10
+      ]
+    }
+  },
+  "instances": {
+    "inst_meander": {
+      "prototype_id": "proto_meander",
+      "transform": {
+        "tx": 0.07500000000000001,
+        "ty": 0.60625,
+        "quarter_turns": 0,
+        "reflected": false
+      }
+    }
+  },
+  "nodes": {
+    "unit": {
+      "type": "instance",
+      "instance_id": "inst_meander"
+    },
+    "root": {
+      "type": "repeat",
+      "count": 4,
+      "displacement": [
+        0.2125,
+        0.0
+      ],
+      "child": "unit"
+    }
+  },
+  "root_id": "root",
+  "active_cover_ids": [
+    "inst_meander"
+  ]
+}

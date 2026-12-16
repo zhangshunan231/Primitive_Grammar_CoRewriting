@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+# Keep exact archived reference bytes for SHA-256 verification.
+data/synthetic/references/*.json -text
+data/vector/references/*.json -text
+data/vector/sources/*.svg -text

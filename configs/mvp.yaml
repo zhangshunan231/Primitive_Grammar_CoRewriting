@@ -1,0 +1,115 @@
+project:
+  seed: 42
+  device: cpu
+  dtype: float32
+
+input:
+  max_size: 512
+  foreground_polarity: auto
+  assume_rectified: true
+
+preprocess:
+  foreground_softness: 0.04
+  soft_threshold: 0.5
+  skeleton_sampling_step: 0.01
+  min_component_size: 8
+  adaptive_min_foreground_extent_px: 32
+  orientation_tolerance_deg: 12.0
+
+render:
+  width: 512
+  height: 512
+  supersampling: 4
+  background: 255
+  foreground: 0
+
+soft_render:
+  edge_temperature: 0.005
+  centerline_width: 0.004
+  centerline_temperature: 0.002
+
+loss:
+  image: 1.0
+  edge: 0.5
+  center_distance: 1.0
+  complexity: 0.05
+  geometry: 0.1
+
+complexity:
+  prototypes: 1.0
+  operators: 0.02
+  free_parameters: 1.0
+  reference: atomic_cover
+
+regularization:
+  connection: 2.0
+  residual_deviation: 4.0
+  bounds: 0.1
+
+optimizer:
+  learning_rate: 0.01
+  coarse_size: 64
+  medium_size: 128
+  fine_size: 256
+  coarse_steps: 80
+  medium_steps: 80
+  fine_steps: 120
+  gradient_clip_norm: 5.0
+  early_stop_patience: 20
+  early_stop_delta: 1.0e-5
+
+primitive_graph:
+  min_segment_length: 0.01
+  endpoint_tolerance: 0.015
+  width_relative_tolerance: 0.35
+  relation_score_threshold: 0.35
+  max_path_atoms: 8
+  max_periodic_path_atoms: 14
+  max_periodic_path_candidates: 192
+  max_periodic_trails: 20000
+  max_periodic_trails_per_signature: 128
+  max_periodic_family_combinations: 50000
+  periodic_max_atomic_segments: 64
+  periodic_min_atoms: 4
+  periodic_min_occurrences: 3
+  simplify_tolerance_px: 1.5
+
+cover:
+  count: 4
+  uncovered_weight: 3.0
+  duplicate_weight: 1.0
+  candidate_count_weight: 0.05
+  target_coverage: 0.98
+  brief_optimization_steps: 20
+  brief_optimization_size: 64
+  brief_learning_rate: 0.003
+
+search:
+  beam_width: 8
+  max_depth: 20
+  patience: 4
+  min_gain: 1.0e-4
+  max_nodes: 256
+  dominance_pruning: true
+  tabu_horizon: 2
+  reserve_rewrite_lanes: true
+  procedural_lane_energy_margin: 0.015
+  objective_resolution: 64
+  optimization_resolution: 64
+  initial_optimization_steps: 8
+  proposal_optimization_steps: 8
+  final_optimization_steps: 32
+  position_tolerance: 0.015
+  geometry_tolerance: 0.020
+  gate_coupled_decomposition: true
+  merge_min_cheap_score: 0.35
+  final_rerank_resolution: 192
+  raster_equivalence_absolute: 0.004
+  raster_equivalence_relative: 0.02
+  structural_equivalence_margin: 0.0
+  selection_prototype_cost: 1.0
+  selection_relation_reward: 0.25
+  proposal_caps:
+    decomposition: 8
+    correspondence: 16
+    hierarchy: 0
